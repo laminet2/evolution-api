@@ -6,6 +6,7 @@
   "type": "commonjs",
   "scripts": {
     "build": "tsc --noEmit && tsup",
+    "build:hostinger": "npm run db:generate && npm run db:deploy && tsup",
     "start": "tsx ./src/main.ts",
     "start:prod": "node dist/main",
     "dev:server": "tsx watch ./src/main.ts",
